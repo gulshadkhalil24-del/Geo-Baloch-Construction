@@ -1,4 +1,4 @@
-# GEEO BALOCH Real Estate & Construction
+# Geo-Baloch-Construction
 
 A premium responsive real estate and construction website for property buying, selling, rentals, construction services and project showcases.
 
